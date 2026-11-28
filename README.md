@@ -1,3 +1,9 @@
+28 novembre 2026:
+En m'appuyant sur ce projet et sur les outils faits en 2014, lors de ma première tentative de traduction. Avec l'aide de l'IA Claude, un nouvel outil a été créé pour reprendre la traduction officiel de SE et la réimplanter dans n'importe quelle version du jeu. Cet outil se trouve avec ce lien https://github.com/zoliaaz/FFXI_Traduction_FR .
+
+Ce qui rend ce dépôt obsolète. 
+
+
 ATTENTION ce message a été écrit par le créateur du projet original, ceci est un fork, mais l'ancien créateur à supprimer l'original.
 
 
